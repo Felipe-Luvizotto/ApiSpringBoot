@@ -49,10 +49,13 @@ Especialidades aceitas: `ORTOPEDIA`, `CARDIOLOGIA`, `GINECOLOGIA` e `DERMATOLOGI
 Precisa de Java 17 e um MySQL.
 
 1. Crie um banco vazio.
-2. Ajuste `spring.datasource.url`, `username` e `password` em `api/src/main/resources/application.properties`.
-3. Rode:
+2. Defina as credenciais por variável de ambiente e rode:
 
 ```bash
+export DB_URL=jdbc:mysql://localhost:3306/clinica   # opcional, esse já é o padrão
+export DB_USERNAME=seu_usuario
+export DB_PASSWORD=sua_senha
+
 cd api
 ./mvnw spring-boot:run
 ```
